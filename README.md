@@ -39,18 +39,6 @@ Currently focusing on:
 
 Features and gameplay systems are subject to change during development.
 
-## Installation
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/GeraldiJari/roguelike-republik-indonesia.git
-   ```
-
-2. Open Godot Engine 4.5.
-3. Import the project by selecting the `project.godot` file.
-4. Run the project.
-
 ## Disclaimer
 
 This is an independent game project. Its fictional setting and characters are inspired by real-world social issues and do not represent any specific individual or political organization.

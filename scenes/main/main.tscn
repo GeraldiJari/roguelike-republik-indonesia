@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://blrc3jthtksab"]
 
 [ext_resource type="Script" uid="uid://bv8kgq63bhqh0" path="res://scripts/managers/combat_manager.gd" id="1_hyk8p"]
+[ext_resource type="Script" uid="uid://b7lsw2nku4wcd" path="res://scripts/managers/card_manager.gd" id="2_iuonh"]
+[ext_resource type="Script" uid="uid://dpj3voy2jd6bq" path="res://scripts/managers/combat_ui.gd" id="3_k2fmo"]
 
 [node name="Main" type="Control" unique_id=878613130]
 layout_mode = 3
@@ -23,3 +25,10 @@ vertical_alignment = 1
 
 [node name="CombatManager" type="Node" parent="." unique_id=1003763456]
 script = ExtResource("1_hyk8p")
+
+[node name="CardManager" type="Node" parent="CombatManager" unique_id=2018470122]
+script = ExtResource("2_iuonh")
+
+[node name="CombatUI" type="Control" parent="." unique_id=1966558539]
+anchors_preset = 0
+script = ExtResource("3_k2fmo")

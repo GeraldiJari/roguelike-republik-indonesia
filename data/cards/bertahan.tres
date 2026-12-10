@@ -6,4 +6,5 @@
 script = ExtResource("1_64i12")
 id = "bertahan"
 card_name = "Bertahan"
+block = 6
 metadata/_custom_type_script = "uid://cfun0qq2pey3f"

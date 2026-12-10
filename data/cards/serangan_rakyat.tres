@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cnsxnhwyj5kpm"]
+
+[ext_resource type="Script" uid="uid://cfun0qq2pey3f" path="res://scripts/cards/card_data.gd" id="1_vp8l5"]
+
+[resource]
+script = ExtResource("1_vp8l5")
+id = "serangan_rakyat"
+card_name = "Serangan Rakyat"
+damage = 6
+metadata/_custom_type_script = "uid://cfun0qq2pey3f"
